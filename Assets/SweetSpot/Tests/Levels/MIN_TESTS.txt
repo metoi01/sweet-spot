@@ -1,0 +1,2 @@
+# En az gecmesi gereken test sayisi (SweetSpot.Levels.Tests derlemesi).
+16

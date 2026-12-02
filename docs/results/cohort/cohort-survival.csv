@@ -1,0 +1,467 @@
+# Simüle; gerçek oyuncu verisi değildir.
+profile,scenario,policy,day,retentionMean,halfWidth
+Orta,telafiye kötümser,None,0,1.000000,0.000000
+Orta,telafiye kötümser,None,1,0.658000,0.017491
+Orta,telafiye kötümser,None,2,0.412000,0.020606
+Orta,telafiye kötümser,None,3,0.237800,0.009632
+Orta,telafiye kötümser,None,4,0.145200,0.012208
+Orta,telafiye kötümser,None,5,0.089800,0.016385
+Orta,telafiye kötümser,None,6,0.052800,0.010063
+Orta,telafiye kötümser,None,7,0.032000,0.006569
+Orta,telafiye kötümser,None,8,0.018800,0.005296
+Orta,telafiye kötümser,None,9,0.011000,0.001963
+Orta,telafiye kötümser,None,10,0.005800,0.003965
+Orta,telafiye kötümser,None,11,0.003600,0.003237
+Orta,telafiye kötümser,None,12,0.001400,0.002720
+Orta,telafiye kötümser,None,13,0.000600,0.001110
+Orta,telafiye kötümser,None,14,0.000400,0.000680
+Orta,telafiye kötümser,None,15,0.000200,0.000555
+Orta,telafiye kötümser,None,16,0.000200,0.000555
+Orta,telafiye kötümser,None,17,0.000200,0.000555
+Orta,telafiye kötümser,None,18,0.000200,0.000555
+Orta,telafiye kötümser,None,19,0.000000,0.000000
+Orta,telafiye kötümser,None,20,0.000000,0.000000
+Orta,telafiye kötümser,None,21,0.000000,0.000000
+Orta,telafiye kötümser,None,22,0.000000,0.000000
+Orta,telafiye kötümser,None,23,0.000000,0.000000
+Orta,telafiye kötümser,None,24,0.000000,0.000000
+Orta,telafiye kötümser,None,25,0.000000,0.000000
+Orta,telafiye kötümser,None,26,0.000000,0.000000
+Orta,telafiye kötümser,None,27,0.000000,0.000000
+Orta,telafiye kötümser,None,28,0.000000,0.000000
+Orta,telafiye kötümser,None,29,0.000000,0.000000
+Orta,telafiye kötümser,None,30,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,0,1.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,1,0.661200,0.018733
+Orta,telafiye kötümser,FrustrationGated,2,0.417000,0.018889
+Orta,telafiye kötümser,FrustrationGated,3,0.243200,0.008752
+Orta,telafiye kötümser,FrustrationGated,4,0.150200,0.014778
+Orta,telafiye kötümser,FrustrationGated,5,0.094600,0.018364
+Orta,telafiye kötümser,FrustrationGated,6,0.056200,0.008883
+Orta,telafiye kötümser,FrustrationGated,7,0.034000,0.005267
+Orta,telafiye kötümser,FrustrationGated,8,0.020000,0.004645
+Orta,telafiye kötümser,FrustrationGated,9,0.011000,0.000878
+Orta,telafiye kötümser,FrustrationGated,10,0.006400,0.002858
+Orta,telafiye kötümser,FrustrationGated,11,0.004000,0.003041
+Orta,telafiye kötümser,FrustrationGated,12,0.001600,0.003237
+Orta,telafiye kötümser,FrustrationGated,13,0.000800,0.001619
+Orta,telafiye kötümser,FrustrationGated,14,0.000600,0.001110
+Orta,telafiye kötümser,FrustrationGated,15,0.000400,0.000680
+Orta,telafiye kötümser,FrustrationGated,16,0.000200,0.000555
+Orta,telafiye kötümser,FrustrationGated,17,0.000200,0.000555
+Orta,telafiye kötümser,FrustrationGated,18,0.000200,0.000555
+Orta,telafiye kötümser,FrustrationGated,19,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,20,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,21,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,22,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,23,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,24,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,25,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,26,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,27,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,28,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,29,0.000000,0.000000
+Orta,telafiye kötümser,FrustrationGated,30,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,0,1.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,1,0.663800,0.019341
+Orta,telafiye kötümser,RewardedAd,2,0.423000,0.021981
+Orta,telafiye kötümser,RewardedAd,3,0.249200,0.009471
+Orta,telafiye kötümser,RewardedAd,4,0.154600,0.011125
+Orta,telafiye kötümser,RewardedAd,5,0.097200,0.019181
+Orta,telafiye kötümser,RewardedAd,6,0.057800,0.011221
+Orta,telafiye kötümser,RewardedAd,7,0.034000,0.007998
+Orta,telafiye kötümser,RewardedAd,8,0.020600,0.003577
+Orta,telafiye kötümser,RewardedAd,9,0.012600,0.002858
+Orta,telafiye kötümser,RewardedAd,10,0.008000,0.003511
+Orta,telafiye kötümser,RewardedAd,11,0.004800,0.002040
+Orta,telafiye kötümser,RewardedAd,12,0.002400,0.001883
+Orta,telafiye kötümser,RewardedAd,13,0.001400,0.000680
+Orta,telafiye kötümser,RewardedAd,14,0.001200,0.000555
+Orta,telafiye kötümser,RewardedAd,15,0.001000,0.000878
+Orta,telafiye kötümser,RewardedAd,16,0.000600,0.000680
+Orta,telafiye kötümser,RewardedAd,17,0.000200,0.000555
+Orta,telafiye kötümser,RewardedAd,18,0.000200,0.000555
+Orta,telafiye kötümser,RewardedAd,19,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,20,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,21,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,22,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,23,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,24,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,25,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,26,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,27,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,28,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,29,0.000000,0.000000
+Orta,telafiye kötümser,RewardedAd,30,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,0,1.000000,0.000000
+Orta,telafiye kötümser,Adaptive,1,0.663600,0.021442
+Orta,telafiye kötümser,Adaptive,2,0.422400,0.023417
+Orta,telafiye kötümser,Adaptive,3,0.251600,0.011432
+Orta,telafiye kötümser,Adaptive,4,0.156400,0.012433
+Orta,telafiye kötümser,Adaptive,5,0.098200,0.016596
+Orta,telafiye kötümser,Adaptive,6,0.058800,0.009012
+Orta,telafiye kötümser,Adaptive,7,0.035000,0.006391
+Orta,telafiye kötümser,Adaptive,8,0.021400,0.002420
+Orta,telafiye kötümser,Adaptive,9,0.013200,0.003213
+Orta,telafiye kötümser,Adaptive,10,0.008200,0.003213
+Orta,telafiye kötümser,Adaptive,11,0.005000,0.002323
+Orta,telafiye kötümser,Adaptive,12,0.002600,0.001883
+Orta,telafiye kötümser,Adaptive,13,0.001600,0.001110
+Orta,telafiye kötümser,Adaptive,14,0.001200,0.000555
+Orta,telafiye kötümser,Adaptive,15,0.001000,0.000000
+Orta,telafiye kötümser,Adaptive,16,0.000600,0.000680
+Orta,telafiye kötümser,Adaptive,17,0.000200,0.000555
+Orta,telafiye kötümser,Adaptive,18,0.000200,0.000555
+Orta,telafiye kötümser,Adaptive,19,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,20,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,21,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,22,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,23,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,24,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,25,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,26,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,27,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,28,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,29,0.000000,0.000000
+Orta,telafiye kötümser,Adaptive,30,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,0,1.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,1,0.684000,0.020076
+Orta,telafiye kötümser,FixedExtraMoves,2,0.445400,0.020126
+Orta,telafiye kötümser,FixedExtraMoves,3,0.274000,0.011173
+Orta,telafiye kötümser,FixedExtraMoves,4,0.176600,0.014280
+Orta,telafiye kötümser,FixedExtraMoves,5,0.115600,0.016225
+Orta,telafiye kötümser,FixedExtraMoves,6,0.073800,0.011118
+Orta,telafiye kötümser,FixedExtraMoves,7,0.045200,0.008970
+Orta,telafiye kötümser,FixedExtraMoves,8,0.027400,0.006946
+Orta,telafiye kötümser,FixedExtraMoves,9,0.016800,0.005580
+Orta,telafiye kötümser,FixedExtraMoves,10,0.010400,0.003683
+Orta,telafiye kötümser,FixedExtraMoves,11,0.006000,0.003724
+Orta,telafiye kötümser,FixedExtraMoves,12,0.003600,0.002990
+Orta,telafiye kötümser,FixedExtraMoves,13,0.002000,0.002483
+Orta,telafiye kötümser,FixedExtraMoves,14,0.001400,0.001415
+Orta,telafiye kötümser,FixedExtraMoves,15,0.001200,0.001039
+Orta,telafiye kötümser,FixedExtraMoves,16,0.000600,0.001110
+Orta,telafiye kötümser,FixedExtraMoves,17,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,18,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,19,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,20,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,21,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,22,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,23,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,24,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,25,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,26,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,27,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,28,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,29,0.000000,0.000000
+Orta,telafiye kötümser,FixedExtraMoves,30,0.000000,0.000000
+Orta,orta,None,0,1.000000,0.000000
+Orta,orta,None,1,0.654800,0.017234
+Orta,orta,None,2,0.409400,0.018758
+Orta,orta,None,3,0.234800,0.010585
+Orta,orta,None,4,0.142400,0.012246
+Orta,orta,None,5,0.088000,0.016909
+Orta,orta,None,6,0.051400,0.010737
+Orta,orta,None,7,0.031400,0.006057
+Orta,orta,None,8,0.018200,0.005073
+Orta,orta,None,9,0.010400,0.001415
+Orta,orta,None,10,0.005400,0.003354
+Orta,orta,None,11,0.003400,0.002858
+Orta,orta,None,12,0.001200,0.002221
+Orta,orta,None,13,0.000600,0.001110
+Orta,orta,None,14,0.000600,0.001110
+Orta,orta,None,15,0.000200,0.000555
+Orta,orta,None,16,0.000200,0.000555
+Orta,orta,None,17,0.000200,0.000555
+Orta,orta,None,18,0.000200,0.000555
+Orta,orta,None,19,0.000000,0.000000
+Orta,orta,None,20,0.000000,0.000000
+Orta,orta,None,21,0.000000,0.000000
+Orta,orta,None,22,0.000000,0.000000
+Orta,orta,None,23,0.000000,0.000000
+Orta,orta,None,24,0.000000,0.000000
+Orta,orta,None,25,0.000000,0.000000
+Orta,orta,None,26,0.000000,0.000000
+Orta,orta,None,27,0.000000,0.000000
+Orta,orta,None,28,0.000000,0.000000
+Orta,orta,None,29,0.000000,0.000000
+Orta,orta,None,30,0.000000,0.000000
+Orta,orta,FrustrationGated,0,1.000000,0.000000
+Orta,orta,FrustrationGated,1,0.659600,0.018489
+Orta,orta,FrustrationGated,2,0.419400,0.019104
+Orta,orta,FrustrationGated,3,0.245200,0.010327
+Orta,orta,FrustrationGated,4,0.152400,0.013446
+Orta,orta,FrustrationGated,5,0.095600,0.016367
+Orta,orta,FrustrationGated,6,0.056200,0.006990
+Orta,orta,FrustrationGated,7,0.034400,0.004442
+Orta,orta,FrustrationGated,8,0.020200,0.004061
+Orta,orta,FrustrationGated,9,0.011400,0.001883
+Orta,orta,FrustrationGated,10,0.006600,0.002574
+Orta,orta,FrustrationGated,11,0.004200,0.001039
+Orta,orta,FrustrationGated,12,0.002000,0.001756
+Orta,orta,FrustrationGated,13,0.001000,0.001241
+Orta,orta,FrustrationGated,14,0.000800,0.001039
+Orta,orta,FrustrationGated,15,0.000600,0.000680
+Orta,orta,FrustrationGated,16,0.000400,0.000680
+Orta,orta,FrustrationGated,17,0.000200,0.000555
+Orta,orta,FrustrationGated,18,0.000200,0.000555
+Orta,orta,FrustrationGated,19,0.000000,0.000000
+Orta,orta,FrustrationGated,20,0.000000,0.000000
+Orta,orta,FrustrationGated,21,0.000000,0.000000
+Orta,orta,FrustrationGated,22,0.000000,0.000000
+Orta,orta,FrustrationGated,23,0.000000,0.000000
+Orta,orta,FrustrationGated,24,0.000000,0.000000
+Orta,orta,FrustrationGated,25,0.000000,0.000000
+Orta,orta,FrustrationGated,26,0.000000,0.000000
+Orta,orta,FrustrationGated,27,0.000000,0.000000
+Orta,orta,FrustrationGated,28,0.000000,0.000000
+Orta,orta,FrustrationGated,29,0.000000,0.000000
+Orta,orta,FrustrationGated,30,0.000000,0.000000
+Orta,orta,RewardedAd,0,1.000000,0.000000
+Orta,orta,RewardedAd,1,0.668200,0.017211
+Orta,orta,RewardedAd,2,0.427800,0.019019
+Orta,orta,RewardedAd,3,0.257000,0.008909
+Orta,orta,RewardedAd,4,0.160600,0.012860
+Orta,orta,RewardedAd,5,0.102200,0.019120
+Orta,orta,RewardedAd,6,0.062000,0.009932
+Orta,orta,RewardedAd,7,0.036000,0.006968
+Orta,orta,RewardedAd,8,0.022000,0.004023
+Orta,orta,RewardedAd,9,0.013200,0.002544
+Orta,orta,RewardedAd,10,0.007600,0.002574
+Orta,orta,RewardedAd,11,0.004600,0.001415
+Orta,orta,RewardedAd,12,0.002200,0.001360
+Orta,orta,RewardedAd,13,0.001200,0.001039
+Orta,orta,RewardedAd,14,0.001000,0.000878
+Orta,orta,RewardedAd,15,0.000800,0.001039
+Orta,orta,RewardedAd,16,0.000600,0.000680
+Orta,orta,RewardedAd,17,0.000200,0.000555
+Orta,orta,RewardedAd,18,0.000200,0.000555
+Orta,orta,RewardedAd,19,0.000000,0.000000
+Orta,orta,RewardedAd,20,0.000000,0.000000
+Orta,orta,RewardedAd,21,0.000000,0.000000
+Orta,orta,RewardedAd,22,0.000000,0.000000
+Orta,orta,RewardedAd,23,0.000000,0.000000
+Orta,orta,RewardedAd,24,0.000000,0.000000
+Orta,orta,RewardedAd,25,0.000000,0.000000
+Orta,orta,RewardedAd,26,0.000000,0.000000
+Orta,orta,RewardedAd,27,0.000000,0.000000
+Orta,orta,RewardedAd,28,0.000000,0.000000
+Orta,orta,RewardedAd,29,0.000000,0.000000
+Orta,orta,RewardedAd,30,0.000000,0.000000
+Orta,orta,Adaptive,0,1.000000,0.000000
+Orta,orta,Adaptive,1,0.670000,0.018267
+Orta,orta,Adaptive,2,0.431800,0.021185
+Orta,orta,Adaptive,3,0.263400,0.011499
+Orta,orta,Adaptive,4,0.166800,0.014111
+Orta,orta,Adaptive,5,0.107400,0.015644
+Orta,orta,Adaptive,6,0.065400,0.008538
+Orta,orta,Adaptive,7,0.038400,0.005454
+Orta,orta,Adaptive,8,0.023400,0.003683
+Orta,orta,Adaptive,9,0.014400,0.003467
+Orta,orta,Adaptive,10,0.008400,0.004080
+Orta,orta,Adaptive,11,0.005200,0.002388
+Orta,orta,Adaptive,12,0.002800,0.001039
+Orta,orta,Adaptive,13,0.001800,0.000555
+Orta,orta,Adaptive,14,0.001200,0.000555
+Orta,orta,Adaptive,15,0.001000,0.000000
+Orta,orta,Adaptive,16,0.000800,0.000555
+Orta,orta,Adaptive,17,0.000600,0.000680
+Orta,orta,Adaptive,18,0.000400,0.000680
+Orta,orta,Adaptive,19,0.000200,0.000555
+Orta,orta,Adaptive,20,0.000200,0.000555
+Orta,orta,Adaptive,21,0.000200,0.000555
+Orta,orta,Adaptive,22,0.000200,0.000555
+Orta,orta,Adaptive,23,0.000000,0.000000
+Orta,orta,Adaptive,24,0.000000,0.000000
+Orta,orta,Adaptive,25,0.000000,0.000000
+Orta,orta,Adaptive,26,0.000000,0.000000
+Orta,orta,Adaptive,27,0.000000,0.000000
+Orta,orta,Adaptive,28,0.000000,0.000000
+Orta,orta,Adaptive,29,0.000000,0.000000
+Orta,orta,Adaptive,30,0.000000,0.000000
+Orta,orta,FixedExtraMoves,0,1.000000,0.000000
+Orta,orta,FixedExtraMoves,1,0.705400,0.018676
+Orta,orta,FixedExtraMoves,2,0.473200,0.013696
+Orta,orta,FixedExtraMoves,3,0.302000,0.014425
+Orta,orta,FixedExtraMoves,4,0.203800,0.017697
+Orta,orta,FixedExtraMoves,5,0.136200,0.015011
+Orta,orta,FixedExtraMoves,6,0.091200,0.010801
+Orta,orta,FixedExtraMoves,7,0.055000,0.006082
+Orta,orta,FixedExtraMoves,8,0.035600,0.006427
+Orta,orta,FixedExtraMoves,9,0.023200,0.005223
+Orta,orta,FixedExtraMoves,10,0.015000,0.003400
+Orta,orta,FixedExtraMoves,11,0.009000,0.002323
+Orta,orta,FixedExtraMoves,12,0.005400,0.002720
+Orta,orta,FixedExtraMoves,13,0.003200,0.001619
+Orta,orta,FixedExtraMoves,14,0.002000,0.001756
+Orta,orta,FixedExtraMoves,15,0.001600,0.001110
+Orta,orta,FixedExtraMoves,16,0.000800,0.001039
+Orta,orta,FixedExtraMoves,17,0.000400,0.000680
+Orta,orta,FixedExtraMoves,18,0.000400,0.000680
+Orta,orta,FixedExtraMoves,19,0.000200,0.000555
+Orta,orta,FixedExtraMoves,20,0.000200,0.000555
+Orta,orta,FixedExtraMoves,21,0.000200,0.000555
+Orta,orta,FixedExtraMoves,22,0.000200,0.000555
+Orta,orta,FixedExtraMoves,23,0.000000,0.000000
+Orta,orta,FixedExtraMoves,24,0.000000,0.000000
+Orta,orta,FixedExtraMoves,25,0.000000,0.000000
+Orta,orta,FixedExtraMoves,26,0.000000,0.000000
+Orta,orta,FixedExtraMoves,27,0.000000,0.000000
+Orta,orta,FixedExtraMoves,28,0.000000,0.000000
+Orta,orta,FixedExtraMoves,29,0.000000,0.000000
+Orta,orta,FixedExtraMoves,30,0.000000,0.000000
+Orta,telafiye iyimser,None,0,1.000000,0.000000
+Orta,telafiye iyimser,None,1,0.652000,0.017292
+Orta,telafiye iyimser,None,2,0.404600,0.016367
+Orta,telafiye iyimser,None,3,0.230000,0.010312
+Orta,telafiye iyimser,None,4,0.139400,0.012464
+Orta,telafiye iyimser,None,5,0.086200,0.017009
+Orta,telafiye iyimser,None,6,0.050200,0.009830
+Orta,telafiye iyimser,None,7,0.030600,0.006244
+Orta,telafiye iyimser,None,8,0.017200,0.004424
+Orta,telafiye iyimser,None,9,0.009600,0.002574
+Orta,telafiye iyimser,None,10,0.005000,0.003619
+Orta,telafiye iyimser,None,11,0.003400,0.002858
+Orta,telafiye iyimser,None,12,0.001000,0.001756
+Orta,telafiye iyimser,None,13,0.000400,0.000680
+Orta,telafiye iyimser,None,14,0.000400,0.000680
+Orta,telafiye iyimser,None,15,0.000200,0.000555
+Orta,telafiye iyimser,None,16,0.000200,0.000555
+Orta,telafiye iyimser,None,17,0.000200,0.000555
+Orta,telafiye iyimser,None,18,0.000200,0.000555
+Orta,telafiye iyimser,None,19,0.000000,0.000000
+Orta,telafiye iyimser,None,20,0.000000,0.000000
+Orta,telafiye iyimser,None,21,0.000000,0.000000
+Orta,telafiye iyimser,None,22,0.000000,0.000000
+Orta,telafiye iyimser,None,23,0.000000,0.000000
+Orta,telafiye iyimser,None,24,0.000000,0.000000
+Orta,telafiye iyimser,None,25,0.000000,0.000000
+Orta,telafiye iyimser,None,26,0.000000,0.000000
+Orta,telafiye iyimser,None,27,0.000000,0.000000
+Orta,telafiye iyimser,None,28,0.000000,0.000000
+Orta,telafiye iyimser,None,29,0.000000,0.000000
+Orta,telafiye iyimser,None,30,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,0,1.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,1,0.659600,0.019582
+Orta,telafiye iyimser,FrustrationGated,2,0.421000,0.015481
+Orta,telafiye iyimser,FrustrationGated,3,0.247000,0.011412
+Orta,telafiye iyimser,FrustrationGated,4,0.153600,0.013785
+Orta,telafiye iyimser,FrustrationGated,5,0.096200,0.017009
+Orta,telafiye iyimser,FrustrationGated,6,0.056200,0.007521
+Orta,telafiye iyimser,FrustrationGated,7,0.035400,0.005593
+Orta,telafiye iyimser,FrustrationGated,8,0.019800,0.004061
+Orta,telafiye iyimser,FrustrationGated,9,0.011200,0.001360
+Orta,telafiye iyimser,FrustrationGated,10,0.006800,0.002691
+Orta,telafiye iyimser,FrustrationGated,11,0.004800,0.001619
+Orta,telafiye iyimser,FrustrationGated,12,0.002000,0.001756
+Orta,telafiye iyimser,FrustrationGated,13,0.000800,0.001039
+Orta,telafiye iyimser,FrustrationGated,14,0.000600,0.000680
+Orta,telafiye iyimser,FrustrationGated,15,0.000600,0.000680
+Orta,telafiye iyimser,FrustrationGated,16,0.000400,0.000680
+Orta,telafiye iyimser,FrustrationGated,17,0.000200,0.000555
+Orta,telafiye iyimser,FrustrationGated,18,0.000200,0.000555
+Orta,telafiye iyimser,FrustrationGated,19,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,20,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,21,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,22,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,23,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,24,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,25,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,26,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,27,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,28,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,29,0.000000,0.000000
+Orta,telafiye iyimser,FrustrationGated,30,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,0,1.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,1,0.671800,0.017675
+Orta,telafiye iyimser,RewardedAd,2,0.432800,0.016503
+Orta,telafiye iyimser,RewardedAd,3,0.262000,0.007998
+Orta,telafiye iyimser,RewardedAd,4,0.165400,0.015570
+Orta,telafiye iyimser,RewardedAd,5,0.105400,0.018510
+Orta,telafiye iyimser,RewardedAd,6,0.064800,0.007822
+Orta,telafiye iyimser,RewardedAd,7,0.037800,0.007469
+Orta,telafiye iyimser,RewardedAd,8,0.021800,0.003213
+Orta,telafiye iyimser,RewardedAd,9,0.012800,0.002221
+Orta,telafiye iyimser,RewardedAd,10,0.007200,0.002544
+Orta,telafiye iyimser,RewardedAd,11,0.004400,0.001415
+Orta,telafiye iyimser,RewardedAd,12,0.001800,0.001841
+Orta,telafiye iyimser,RewardedAd,13,0.000800,0.001360
+Orta,telafiye iyimser,RewardedAd,14,0.000400,0.000680
+Orta,telafiye iyimser,RewardedAd,15,0.000400,0.000680
+Orta,telafiye iyimser,RewardedAd,16,0.000200,0.000555
+Orta,telafiye iyimser,RewardedAd,17,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,18,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,19,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,20,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,21,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,22,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,23,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,24,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,25,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,26,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,27,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,28,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,29,0.000000,0.000000
+Orta,telafiye iyimser,RewardedAd,30,0.000000,0.000000
+Orta,telafiye iyimser,Adaptive,0,1.000000,0.000000
+Orta,telafiye iyimser,Adaptive,1,0.675400,0.018174
+Orta,telafiye iyimser,Adaptive,2,0.441600,0.018696
+Orta,telafiye iyimser,Adaptive,3,0.273600,0.008935
+Orta,telafiye iyimser,Adaptive,4,0.176000,0.016446
+Orta,telafiye iyimser,Adaptive,5,0.113400,0.018110
+Orta,telafiye iyimser,Adaptive,6,0.070200,0.008160
+Orta,telafiye iyimser,Adaptive,7,0.042400,0.006367
+Orta,telafiye iyimser,Adaptive,8,0.025000,0.003400
+Orta,telafiye iyimser,Adaptive,9,0.015400,0.003237
+Orta,telafiye iyimser,Adaptive,10,0.009600,0.002420
+Orta,telafiye iyimser,Adaptive,11,0.006000,0.001963
+Orta,telafiye iyimser,Adaptive,12,0.003000,0.001241
+Orta,telafiye iyimser,Adaptive,13,0.001600,0.000680
+Orta,telafiye iyimser,Adaptive,14,0.001000,0.000000
+Orta,telafiye iyimser,Adaptive,15,0.001000,0.000000
+Orta,telafiye iyimser,Adaptive,16,0.000800,0.000555
+Orta,telafiye iyimser,Adaptive,17,0.000400,0.000680
+Orta,telafiye iyimser,Adaptive,18,0.000200,0.000555
+Orta,telafiye iyimser,Adaptive,19,0.000200,0.000555
+Orta,telafiye iyimser,Adaptive,20,0.000200,0.000555
+Orta,telafiye iyimser,Adaptive,21,0.000200,0.000555
+Orta,telafiye iyimser,Adaptive,22,0.000200,0.000555
+Orta,telafiye iyimser,Adaptive,23,0.000000,0.000000
+Orta,telafiye iyimser,Adaptive,24,0.000000,0.000000
+Orta,telafiye iyimser,Adaptive,25,0.000000,0.000000
+Orta,telafiye iyimser,Adaptive,26,0.000000,0.000000
+Orta,telafiye iyimser,Adaptive,27,0.000000,0.000000
+Orta,telafiye iyimser,Adaptive,28,0.000000,0.000000
+Orta,telafiye iyimser,Adaptive,29,0.000000,0.000000
+Orta,telafiye iyimser,Adaptive,30,0.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,0,1.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,1,0.727800,0.015316
+Orta,telafiye iyimser,FixedExtraMoves,2,0.502200,0.014568
+Orta,telafiye iyimser,FixedExtraMoves,3,0.332200,0.011358
+Orta,telafiye iyimser,FixedExtraMoves,4,0.229200,0.021330
+Orta,telafiye iyimser,FixedExtraMoves,5,0.155800,0.019360
+Orta,telafiye iyimser,FixedExtraMoves,6,0.105600,0.008628
+Orta,telafiye iyimser,FixedExtraMoves,7,0.068600,0.004695
+Orta,telafiye iyimser,FixedExtraMoves,8,0.044600,0.005863
+Orta,telafiye iyimser,FixedExtraMoves,9,0.029400,0.003683
+Orta,telafiye iyimser,FixedExtraMoves,10,0.019000,0.004645
+Orta,telafiye iyimser,FixedExtraMoves,11,0.011800,0.003867
+Orta,telafiye iyimser,FixedExtraMoves,12,0.007200,0.004061
+Orta,telafiye iyimser,FixedExtraMoves,13,0.003800,0.001619
+Orta,telafiye iyimser,FixedExtraMoves,14,0.002800,0.001841
+Orta,telafiye iyimser,FixedExtraMoves,15,0.002000,0.001520
+Orta,telafiye iyimser,FixedExtraMoves,16,0.001200,0.000555
+Orta,telafiye iyimser,FixedExtraMoves,17,0.000800,0.000555
+Orta,telafiye iyimser,FixedExtraMoves,18,0.000600,0.000680
+Orta,telafiye iyimser,FixedExtraMoves,19,0.000200,0.000555
+Orta,telafiye iyimser,FixedExtraMoves,20,0.000200,0.000555
+Orta,telafiye iyimser,FixedExtraMoves,21,0.000200,0.000555
+Orta,telafiye iyimser,FixedExtraMoves,22,0.000200,0.000555
+Orta,telafiye iyimser,FixedExtraMoves,23,0.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,24,0.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,25,0.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,26,0.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,27,0.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,28,0.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,29,0.000000,0.000000
+Orta,telafiye iyimser,FixedExtraMoves,30,0.000000,0.000000

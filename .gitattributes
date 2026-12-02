@@ -1,0 +1,3 @@
+# Sonuc dosyalari LF kalsin: autocrlf=true Windows klonunda records.csv CRLF olup sha256 kanitini bozmasin
+docs/results/* text eol=lf
+*.csv text eol=lf

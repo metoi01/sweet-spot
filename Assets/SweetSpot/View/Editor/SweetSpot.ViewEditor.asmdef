@@ -1,0 +1,19 @@
+{
+    "name": "SweetSpot.ViewEditor",
+    "rootNamespace": "SweetSpot.ViewEditor",
+    "references": [
+        "SweetSpot.Core",
+        "SweetSpot.View"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

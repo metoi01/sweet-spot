@@ -1,0 +1,17 @@
+id: 05
+tier: easy   # tasarım niyeti; ölçülmüş zorluk DEĞİL (bot henüz koşmadı)
+moves: 24
+continue: 5
+colors: 4
+preview: 0
+goal: collect yellow 12
+grid:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+# # . . . . . # #

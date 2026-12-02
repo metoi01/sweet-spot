@@ -1,0 +1,7 @@
+# Resmi kosu yapilandirmasi (paket b). Hipotez: docs/results/hypothesis.md (bu dosyadan once commit'li).
+# Kullanim: tools/run-sim.ps1 -Config docs/results/sim-config.txt -Out <cikti klasoru>
+levels: Assets/SweetSpot/Levels
+bots: random, greedy
+previews: 0, 2
+seeds: 1000
+firstSeed: 0

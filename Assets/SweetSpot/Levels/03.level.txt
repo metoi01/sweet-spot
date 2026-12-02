@@ -1,0 +1,18 @@
+id: 03
+tier: normal   # tasarım niyeti; ölçülmüş zorluk DEĞİL (bot henüz koşmadı)
+moves: 22
+continue: 5
+colors: 5
+preview: 2
+goal: collect red 11
+goal: collect blue 11
+grid:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+# . . . . . . . #
+# # . . . . . # #

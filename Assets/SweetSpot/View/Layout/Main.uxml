@@ -1,0 +1,73 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="screen" class="screen">
+        <ui:VisualElement name="veil" class="veil" picking-mode="Ignore" />
+        <ui:VisualElement name="column" class="column">
+            <ui:VisualElement name="side" class="side">
+                <ui:VisualElement name="title" class="title">
+                    <ui:Label name="title-text" class="title__text" text="Sweet Spot" />
+                    <ui:VisualElement name="menu-button" class="menu-button">
+                        <ui:VisualElement class="menu-button__bar" picking-mode="Ignore" />
+                        <ui:VisualElement class="menu-button__bar" picking-mode="Ignore" />
+                        <ui:VisualElement class="menu-button__bar" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="stage" class="stage">
+                <ui:VisualElement name="topbar" class="topbar">
+                    <ui:VisualElement name="moves-chip" class="chip chip--moves">
+                        <ui:Label name="moves-label" class="chip__label" text="Hamle" />
+                        <ui:Label name="moves-value" class="chip__value" text="0" />
+                        <ui:Label name="moves-bonus" class="chip__bonus" text="" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="goals" class="goals" />
+                </ui:VisualElement>
+                <ui:VisualElement name="playfield" class="playfield">
+                    <ui:Label name="strip-caption" class="caption" text="Sıradaki taşlar" />
+                    <ui:VisualElement name="board-host" class="board-host" />
+                    <ui:Label name="chain-toast" class="toast" text="" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="home" class="home">
+            <ui:VisualElement name="home-column" class="home__column">
+                <ui:VisualElement name="home-logo" class="home__logo">
+                    <ui:Label name="home-logo-text" class="title__text" text="Sweet Spot" />
+                </ui:VisualElement>
+                <ui:VisualElement name="home-buttons" class="home__buttons" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="tutorial" class="tutorial" picking-mode="Ignore">
+            <ui:VisualElement name="tutorial-ring" class="tutorial__ring" picking-mode="Ignore">
+                <ui:VisualElement class="tutorial__ring-inner" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement name="tutorial-dock" class="tutorial__dock" picking-mode="Ignore">
+                <ui:VisualElement name="tutorial-card" class="tutorial__card">
+                    <ui:Label name="tutorial-text" class="tutorial__text" text="" />
+                    <ui:VisualElement name="tutorial-buttons" class="tutorial__buttons" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="settings-layer" class="sheet-layer">
+            <ui:VisualElement name="settings-backdrop" class="sheet-backdrop" />
+            <ui:VisualElement name="settings-sheet" class="sheet">
+                <ui:Label name="settings-title" class="sheet__title" text="" />
+                <ui:VisualElement name="setting-reduced" class="setting">
+                    <ui:Label name="setting-reduced-label" class="setting__label" text="Hareketi azalt" />
+                </ui:VisualElement>
+                <ui:VisualElement name="setting-dark" class="setting">
+                    <ui:Label name="setting-dark-label" class="setting__label" text="Koyu tema" />
+                </ui:VisualElement>
+                <ui:VisualElement name="settings-buttons" class="sheet__buttons" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="sheet-layer" class="sheet-layer">
+            <ui:VisualElement name="sheet-backdrop" class="sheet-backdrop" />
+            <ui:VisualElement name="sheet" class="sheet">
+                <ui:VisualElement class="sheet__grip" />
+                <ui:Label name="sheet-title" class="sheet__title" text="" />
+                <ui:Label name="sheet-body" class="sheet__body" text="" />
+                <ui:VisualElement name="sheet-buttons" class="sheet__buttons" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

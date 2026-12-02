@@ -1,0 +1,17 @@
+id: 01
+tier: easy   # tasarım niyeti; ölçülmüş zorluk DEĞİL (bot henüz koşmadı)
+moves: 25
+continue: 5
+colors: 4
+preview: 2
+goal: collect red 12
+grid:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .

@@ -1,0 +1,2 @@
+# En az gecmesi gereken test sayisi (SweetSpot.Core.Tests derlemesi; [Explicit] testler sayilmaz).
+459

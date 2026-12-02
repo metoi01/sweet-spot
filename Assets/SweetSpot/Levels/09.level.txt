@@ -1,0 +1,17 @@
+id: 09
+tier: easy   # tasarım niyeti; ölçülmüş zorluk DEĞİL (bot henüz koşmadı)
+moves: 26
+continue: 5
+colors: 4
+preview: 2
+goal: collect green 14
+grid:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . # # # . . .

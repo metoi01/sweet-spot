@@ -1,0 +1,122 @@
+# Simüle; gerçek oyuncu verisi değildir.
+profile,scenario,policy,metric,mean,halfWidth,diffVsNoneMean,diffVsNoneHalfWidth,economic,satisfaction,conflict,information
+Orta,telafiye kötümser,None,D1,0.658000,0.017491,,,,,,var
+Orta,telafiye kötümser,None,D3,0.237800,0.009632,,,,,,var
+Orta,telafiye kötümser,None,D7,0.032000,0.006569,,,,,,var
+Orta,telafiye kötümser,None,ARPDAU proxy,0.212423,0.006663,,,,,,var
+Orta,telafiye kötümser,None,hayal kırıklığı sıklığı (100 denemede),1.997393,0.139278,,,,,,var
+Orta,telafiye kötümser,None,kurtarma anı oranı,,,,,,,,var
+Orta,telafiye kötümser,None,kutlama anı (deneme başına),3.497942,0.018028,,,,,,var
+Orta,telafiye kötümser,None,akış seviyesi oranı,0.027209,0.000835,,,,,,var
+Orta,telafiye kötümser,FrustrationGated,D1,0.661200,0.018733,0.003200,0.002040,belirsiz,önde,,var
+Orta,telafiye kötümser,FrustrationGated,D3,0.243200,0.008752,0.005400,0.002858,belirsiz,önde,,var
+Orta,telafiye kötümser,FrustrationGated,D7,0.034000,0.005267,0.002000,0.003165,belirsiz,önde,,var
+Orta,telafiye kötümser,FrustrationGated,ARPDAU proxy,0.210886,0.007652,-0.001537,0.001637,belirsiz,önde,,var
+Orta,telafiye kötümser,FrustrationGated,hayal kırıklığı sıklığı (100 denemede),1.841324,0.116093,-0.156069,0.032472,belirsiz,önde,,var
+Orta,telafiye kötümser,FrustrationGated,kurtarma anı oranı,0.133752,0.016778,,,belirsiz,önde,,var
+Orta,telafiye kötümser,FrustrationGated,kutlama anı (deneme başına),3.509860,0.018812,0.011918,0.002167,belirsiz,önde,,var
+Orta,telafiye kötümser,FrustrationGated,akış seviyesi oranı,0.027080,0.000865,-0.000129,0.000051,belirsiz,önde,,var
+Orta,telafiye kötümser,RewardedAd,D1,0.663800,0.019341,0.005800,0.002040,önde,önde,,var
+Orta,telafiye kötümser,RewardedAd,D3,0.249200,0.009471,0.011400,0.004173,önde,önde,,var
+Orta,telafiye kötümser,RewardedAd,D7,0.034000,0.007998,0.002000,0.003724,önde,önde,,var
+Orta,telafiye kötümser,RewardedAd,ARPDAU proxy,0.242480,0.007782,0.030058,0.003353,önde,önde,,var
+Orta,telafiye kötümser,RewardedAd,hayal kırıklığı sıklığı (100 denemede),1.871973,0.101220,-0.125420,0.056577,önde,önde,,var
+Orta,telafiye kötümser,RewardedAd,kurtarma anı oranı,0.139214,0.016894,,,önde,önde,,var
+Orta,telafiye kötümser,RewardedAd,kutlama anı (deneme başına),3.524903,0.016432,0.026961,0.006584,önde,önde,,var
+Orta,telafiye kötümser,RewardedAd,akış seviyesi oranı,0.027158,0.000684,-0.000051,0.000386,önde,önde,,var
+Orta,telafiye kötümser,Adaptive,D1,0.663600,0.021442,0.005600,0.004080,önde,önde,,var
+Orta,telafiye kötümser,Adaptive,D3,0.251600,0.011432,0.013800,0.005440,önde,önde,,var
+Orta,telafiye kötümser,Adaptive,D7,0.035000,0.006391,0.003000,0.005954,önde,önde,,var
+Orta,telafiye kötümser,Adaptive,ARPDAU proxy,0.239188,0.008567,0.026765,0.002445,önde,önde,,var
+Orta,telafiye kötümser,Adaptive,hayal kırıklığı sıklığı (100 denemede),1.830371,0.088826,-0.167022,0.070607,önde,önde,,var
+Orta,telafiye kötümser,Adaptive,kurtarma anı oranı,0.107240,0.017715,,,önde,önde,,var
+Orta,telafiye kötümser,Adaptive,kutlama anı (deneme başına),3.523042,0.016494,0.025099,0.006462,önde,önde,,var
+Orta,telafiye kötümser,Adaptive,akış seviyesi oranı,0.027157,0.000682,-0.000052,0.000350,önde,önde,,var
+Orta,telafiye kötümser,FixedExtraMoves,D1,0.684000,0.020076,0.026000,0.005411,karışık,önde,,var
+Orta,telafiye kötümser,FixedExtraMoves,D3,0.274000,0.011173,0.036200,0.005783,karışık,önde,,var
+Orta,telafiye kötümser,FixedExtraMoves,D7,0.045200,0.008970,0.013200,0.004919,karışık,önde,,var
+Orta,telafiye kötümser,FixedExtraMoves,ARPDAU proxy,0.187333,0.011937,-0.025089,0.005959,karışık,önde,,var
+Orta,telafiye kötümser,FixedExtraMoves,hayal kırıklığı sıklığı (100 denemede),1.630251,0.094767,-0.367142,0.066875,karışık,önde,,var
+Orta,telafiye kötümser,FixedExtraMoves,kurtarma anı oranı,0.139378,0.009007,,,karışık,önde,,var
+Orta,telafiye kötümser,FixedExtraMoves,kutlama anı (deneme başına),3.590590,0.017333,0.092647,0.011122,karışık,önde,,var
+Orta,telafiye kötümser,FixedExtraMoves,akış seviyesi oranı,0.027167,0.000635,-0.000042,0.000721,karışık,önde,,var
+Orta,orta,None,D1,0.654800,0.017234,,,,,,var
+Orta,orta,None,D3,0.234800,0.010585,,,,,,var
+Orta,orta,None,D7,0.031400,0.006057,,,,,,var
+Orta,orta,None,ARPDAU proxy,0.141481,0.007234,,,,,,var
+Orta,orta,None,hayal kırıklığı sıklığı (100 denemede),2.025509,0.129357,,,,,,var
+Orta,orta,None,kurtarma anı oranı,,,,,,,,var
+Orta,orta,None,kutlama anı (deneme başına),3.490203,0.015825,,,,,,var
+Orta,orta,None,akış seviyesi oranı,0.027078,0.000820,,,,,,var
+Orta,orta,FrustrationGated,D1,0.659600,0.018489,0.004800,0.002388,belirsiz,önde,,var
+Orta,orta,FrustrationGated,D3,0.245200,0.010327,0.010400,0.003354,belirsiz,önde,,var
+Orta,orta,FrustrationGated,D7,0.034400,0.004442,0.003000,0.004117,belirsiz,önde,,var
+Orta,orta,FrustrationGated,ARPDAU proxy,0.140698,0.009201,-0.000782,0.002559,belirsiz,önde,,var
+Orta,orta,FrustrationGated,hayal kırıklığı sıklığı (100 denemede),1.882173,0.099517,-0.143336,0.043742,belirsiz,önde,,var
+Orta,orta,FrustrationGated,kurtarma anı oranı,0.132069,0.014839,,,belirsiz,önde,,var
+Orta,orta,FrustrationGated,kutlama anı (deneme başına),3.505200,0.015496,0.014997,0.001314,belirsiz,önde,,var
+Orta,orta,FrustrationGated,akış seviyesi oranı,0.027079,0.000707,0.000001,0.000207,belirsiz,önde,,var
+Orta,orta,RewardedAd,D1,0.668200,0.017211,0.013400,0.003354,önde,önde,,var
+Orta,orta,RewardedAd,D3,0.257000,0.008909,0.022200,0.004595,önde,önde,,var
+Orta,orta,RewardedAd,D7,0.036000,0.006968,0.004600,0.003683,önde,önde,,var
+Orta,orta,RewardedAd,ARPDAU proxy,0.174506,0.007308,0.033026,0.002458,önde,önde,,var
+Orta,orta,RewardedAd,hayal kırıklığı sıklığı (100 denemede),1.930279,0.094344,-0.095231,0.062250,önde,önde,,var
+Orta,orta,RewardedAd,kurtarma anı oranı,0.138834,0.015999,,,önde,önde,,var
+Orta,orta,RewardedAd,kutlama anı (deneme başına),3.521179,0.014317,0.030977,0.005721,önde,önde,,var
+Orta,orta,RewardedAd,akış seviyesi oranı,0.027087,0.000609,0.000010,0.000215,önde,önde,,var
+Orta,orta,Adaptive,D1,0.670000,0.018267,0.015200,0.002964,önde,önde,,var
+Orta,orta,Adaptive,D3,0.263400,0.011499,0.028600,0.004776,önde,önde,,var
+Orta,orta,Adaptive,D7,0.038400,0.005454,0.007000,0.005411,önde,önde,,var
+Orta,orta,Adaptive,ARPDAU proxy,0.171343,0.008954,0.029863,0.002093,önde,önde,,var
+Orta,orta,Adaptive,hayal kırıklığı sıklığı (100 denemede),1.886315,0.065813,-0.139195,0.075079,önde,önde,,var
+Orta,orta,Adaptive,kurtarma anı oranı,0.108083,0.015691,,,önde,önde,,var
+Orta,orta,Adaptive,kutlama anı (deneme başına),3.522631,0.013602,0.032428,0.005141,önde,önde,,var
+Orta,orta,Adaptive,akış seviyesi oranı,0.027139,0.000534,0.000061,0.000338,önde,önde,,var
+Orta,orta,FixedExtraMoves,D1,0.705400,0.018676,0.050600,0.011331,karışık,önde,,var
+Orta,orta,FixedExtraMoves,D3,0.302000,0.014425,0.067200,0.006475,karışık,önde,,var
+Orta,orta,FixedExtraMoves,D7,0.055000,0.006082,0.023600,0.002720,karışık,önde,,var
+Orta,orta,FixedExtraMoves,ARPDAU proxy,0.127357,0.009010,-0.014124,0.005020,karışık,önde,,var
+Orta,orta,FixedExtraMoves,hayal kırıklığı sıklığı (100 denemede),1.746590,0.075057,-0.278920,0.103110,karışık,önde,,var
+Orta,orta,FixedExtraMoves,kurtarma anı oranı,0.140081,0.008181,,,karışık,önde,,var
+Orta,orta,FixedExtraMoves,kutlama anı (deneme başına),3.590646,0.016657,0.100443,0.011226,karışık,önde,,var
+Orta,orta,FixedExtraMoves,akış seviyesi oranı,0.027265,0.000715,0.000187,0.000889,karışık,önde,,var
+Orta,telafiye iyimser,None,D1,0.652000,0.017292,,,,,,var
+Orta,telafiye iyimser,None,D3,0.230000,0.010312,,,,,,var
+Orta,telafiye iyimser,None,D7,0.030600,0.006244,,,,,,var
+Orta,telafiye iyimser,None,ARPDAU proxy,0.068259,0.006355,,,,,,var
+Orta,telafiye iyimser,None,hayal kırıklığı sıklığı (100 denemede),2.070891,0.147511,,,,,,var
+Orta,telafiye iyimser,None,kurtarma anı oranı,,,,,,,,var
+Orta,telafiye iyimser,None,kutlama anı (deneme başına),3.478965,0.013283,,,,,,var
+Orta,telafiye iyimser,None,akış seviyesi oranı,0.026890,0.000764,,,,,,var
+Orta,telafiye iyimser,FrustrationGated,D1,0.659600,0.019582,0.007600,0.004612,önde,önde,,var
+Orta,telafiye iyimser,FrustrationGated,D3,0.247000,0.011412,0.017000,0.002911,önde,önde,,var
+Orta,telafiye iyimser,FrustrationGated,D7,0.035400,0.005593,0.004800,0.003766,önde,önde,,var
+Orta,telafiye iyimser,FrustrationGated,ARPDAU proxy,0.068676,0.006366,0.000417,0.001519,önde,önde,,var
+Orta,telafiye iyimser,FrustrationGated,hayal kırıklığı sıklığı (100 denemede),1.921010,0.105893,-0.149881,0.061178,önde,önde,,var
+Orta,telafiye iyimser,FrustrationGated,kurtarma anı oranı,0.132237,0.015612,,,önde,önde,,var
+Orta,telafiye iyimser,FrustrationGated,kutlama anı (deneme başına),3.496159,0.012900,0.017194,0.001324,önde,önde,,var
+Orta,telafiye iyimser,FrustrationGated,akış seviyesi oranı,0.027011,0.000554,0.000121,0.000254,önde,önde,,var
+Orta,telafiye iyimser,RewardedAd,D1,0.671800,0.017675,0.019800,0.004595,önde,belirsiz,,var
+Orta,telafiye iyimser,RewardedAd,D3,0.262000,0.007998,0.032000,0.008328,önde,belirsiz,,var
+Orta,telafiye iyimser,RewardedAd,D7,0.037800,0.007469,0.007200,0.002831,önde,belirsiz,,var
+Orta,telafiye iyimser,RewardedAd,ARPDAU proxy,0.103331,0.004544,0.035073,0.002249,önde,belirsiz,,var
+Orta,telafiye iyimser,RewardedAd,hayal kırıklığı sıklığı (100 denemede),1.997363,0.110801,-0.073528,0.099326,önde,belirsiz,,var
+Orta,telafiye iyimser,RewardedAd,kurtarma anı oranı,0.138242,0.015037,,,önde,belirsiz,,var
+Orta,telafiye iyimser,RewardedAd,kutlama anı (deneme başına),3.513935,0.011831,0.034970,0.003948,önde,belirsiz,,var
+Orta,telafiye iyimser,RewardedAd,akış seviyesi oranı,0.026837,0.000592,-0.000052,0.000403,önde,belirsiz,,var
+Orta,telafiye iyimser,Adaptive,D1,0.675400,0.018174,0.023400,0.003577,önde,önde,,var
+Orta,telafiye iyimser,Adaptive,D3,0.273600,0.008935,0.043600,0.006244,önde,önde,,var
+Orta,telafiye iyimser,Adaptive,D7,0.042400,0.006367,0.011800,0.005369,önde,önde,,var
+Orta,telafiye iyimser,Adaptive,ARPDAU proxy,0.099957,0.005612,0.031699,0.001694,önde,önde,,var
+Orta,telafiye iyimser,Adaptive,hayal kırıklığı sıklığı (100 denemede),1.946514,0.097562,-0.124377,0.108880,önde,önde,,var
+Orta,telafiye iyimser,Adaptive,kurtarma anı oranı,0.106636,0.016209,,,önde,önde,,var
+Orta,telafiye iyimser,Adaptive,kutlama anı (deneme başına),3.516289,0.011305,0.037324,0.002801,önde,önde,,var
+Orta,telafiye iyimser,Adaptive,akış seviyesi oranı,0.027048,0.000477,0.000158,0.000583,önde,önde,,var
+Orta,telafiye iyimser,FixedExtraMoves,D1,0.727800,0.015316,0.075800,0.010978,önde,önde,,var
+Orta,telafiye iyimser,FixedExtraMoves,D3,0.332200,0.011358,0.102200,0.007822,önde,önde,,var
+Orta,telafiye iyimser,FixedExtraMoves,D7,0.068600,0.004695,0.038000,0.003619,önde,önde,,var
+Orta,telafiye iyimser,FixedExtraMoves,ARPDAU proxy,0.064202,0.007012,-0.004057,0.005002,önde,önde,,var
+Orta,telafiye iyimser,FixedExtraMoves,hayal kırıklığı sıklığı (100 denemede),1.837314,0.090575,-0.233577,0.135011,önde,önde,,var
+Orta,telafiye iyimser,FixedExtraMoves,kurtarma anı oranı,0.139194,0.009927,,,önde,önde,,var
+Orta,telafiye iyimser,FixedExtraMoves,kutlama anı (deneme başına),3.588956,0.014002,0.109991,0.007340,önde,önde,,var
+Orta,telafiye iyimser,FixedExtraMoves,akış seviyesi oranı,0.027156,0.000745,0.000267,0.001193,önde,önde,,var

@@ -1,0 +1,7 @@
+# Simüle; gerçek oyuncu verisi değildir.
+30d8a59c2581109924f97a2bb6dea931571692f2156cee525a08eb9c2c4d4f8d  cohort-report.md
+c948ab9c8664443856afa57d7a2717b04fb8018f215919dd7c967ac2d98abd03  cohort-sweep.csv
+0bbc00d4cbb6beecee10b981908f0127f783143ca83dce4463da989f8ac66d8b  cohort-breakpoints.csv
+e194e566e164c45738d7c83965c0050ef2a0c714627bda3ef3b1e60abe62e59a  cohort-heatmap.csv
+7a985324c850d10df22b5dbc2c5cd5329d7776f45b6c6cf6178e9433dfb58d19  cohort-matrix.csv
+b0f08116604b2bc0d766533186ce5c7dfd202236360d022b297d61e4e74118dd  cohort-survival.csv

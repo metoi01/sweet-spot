@@ -1,0 +1,18 @@
+id: 07
+tier: hard   # tasarım niyeti; ölçülmüş zorluk DEĞİL (bot henüz koşmadı)
+moves: 20
+continue: 5
+colors: 5
+preview: 2
+goal: collect purple 18
+goal: clear box 9
+grid:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. B . . B . . B .
+B B . B B B . B B

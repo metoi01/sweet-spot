@@ -1,0 +1,63 @@
+# Simüle; gerçek oyuncu verisi değildir.
+parameter,metric,policyA,policyB,breakpoint,belowLeader,aboveLeader,uncertain
+b_near,D7,FrustrationGated,None,,FrustrationGated,FrustrationGated,[0.0667  0.1667]
+b_near,ARPDAU proxy,FrustrationGated,None,~0.0386,belirsiz,None,[0  0.1667]
+b_near,D7,RewardedAd,None,,RewardedAd,RewardedAd,yok
+b_near,ARPDAU proxy,RewardedAd,None,,RewardedAd,RewardedAd,yok
+b_near,D7,RewardedAd,FrustrationGated,,belirsiz,belirsiz,tüm tarama aralığı [0  0.2]
+b_near,ARPDAU proxy,RewardedAd,FrustrationGated,,RewardedAd,RewardedAd,yok
+b_near,D7,Adaptive,None,,Adaptive,Adaptive,[0.1667  0.1667]
+b_near,ARPDAU proxy,Adaptive,None,,Adaptive,Adaptive,yok
+b_near,D7,Adaptive,FrustrationGated,,Adaptive,Adaptive,[0.1667  0.2]
+b_near,ARPDAU proxy,Adaptive,FrustrationGated,,Adaptive,Adaptive,yok
+b_near,D7,Adaptive,RewardedAd,,belirsiz,belirsiz,tüm tarama aralığı [0  0.2]
+b_near,ARPDAU proxy,Adaptive,RewardedAd,,RewardedAd,RewardedAd,[0.1  0.1]
+b_near,D7,FixedExtraMoves,None,,FixedExtraMoves,FixedExtraMoves,yok
+b_near,ARPDAU proxy,FixedExtraMoves,None,~0.0104,belirsiz,None,[0  0]
+b_near,D7,FixedExtraMoves,FrustrationGated,,FixedExtraMoves,FixedExtraMoves,yok
+b_near,ARPDAU proxy,FixedExtraMoves,FrustrationGated,~0.0091,belirsiz,FrustrationGated,[0  0]
+b_near,D7,FixedExtraMoves,RewardedAd,,FixedExtraMoves,FixedExtraMoves,yok
+b_near,ARPDAU proxy,FixedExtraMoves,RewardedAd,,RewardedAd,RewardedAd,yok
+b_near,D7,FixedExtraMoves,Adaptive,,FixedExtraMoves,FixedExtraMoves,yok
+b_near,ARPDAU proxy,FixedExtraMoves,Adaptive,,Adaptive,Adaptive,yok
+g,D7,FrustrationGated,None,,FrustrationGated,FrustrationGated,[0  0.4167]
+g,ARPDAU proxy,FrustrationGated,None,,belirsiz,belirsiz,tüm tarama aralığı [0  0.5]
+g,D7,RewardedAd,None,,RewardedAd,RewardedAd,[0  0.1667]
+g,ARPDAU proxy,RewardedAd,None,,RewardedAd,RewardedAd,yok
+g,D7,RewardedAd,FrustrationGated,~0.0625,belirsiz,belirsiz,tüm tarama aralığı [0  0.5]
+g,ARPDAU proxy,RewardedAd,FrustrationGated,,RewardedAd,RewardedAd,yok
+g,D7,Adaptive,None,,Adaptive,Adaptive,[0  0.0833]
+g,ARPDAU proxy,Adaptive,None,,Adaptive,Adaptive,yok
+g,D7,Adaptive,FrustrationGated,,Adaptive,Adaptive,[0  0]
+g,ARPDAU proxy,Adaptive,FrustrationGated,,Adaptive,Adaptive,yok
+g,D7,Adaptive,RewardedAd,,Adaptive,Adaptive,[0  0.4167]
+g,ARPDAU proxy,Adaptive,RewardedAd,,RewardedAd,RewardedAd,[0.25  0.5]
+g,D7,FixedExtraMoves,None,,FixedExtraMoves,FixedExtraMoves,yok
+g,ARPDAU proxy,FixedExtraMoves,None,,None,None,yok
+g,D7,FixedExtraMoves,FrustrationGated,,FixedExtraMoves,FixedExtraMoves,yok
+g,ARPDAU proxy,FixedExtraMoves,FrustrationGated,,FrustrationGated,FrustrationGated,yok
+g,D7,FixedExtraMoves,RewardedAd,,FixedExtraMoves,FixedExtraMoves,yok
+g,ARPDAU proxy,FixedExtraMoves,RewardedAd,,RewardedAd,RewardedAd,yok
+g,D7,FixedExtraMoves,Adaptive,,FixedExtraMoves,FixedExtraMoves,yok
+g,ARPDAU proxy,FixedExtraMoves,Adaptive,,Adaptive,Adaptive,yok
+q0,D7,FrustrationGated,None,,FrustrationGated,FrustrationGated,[0.0567  0.1033]
+q0,ARPDAU proxy,FrustrationGated,None,,belirsiz,belirsiz,tüm tarama aralığı [0.01  0.15]
+q0,D7,RewardedAd,None,,RewardedAd,RewardedAd,[0.15  0.15]
+q0,ARPDAU proxy,RewardedAd,None,,RewardedAd,RewardedAd,yok
+q0,D7,RewardedAd,FrustrationGated,~0.0127,belirsiz,belirsiz,tüm tarama aralığı [0.01  0.15]
+q0,D7,RewardedAd,FrustrationGated,~0.1383,belirsiz,belirsiz,tüm tarama aralığı [0.01  0.15]
+q0,ARPDAU proxy,RewardedAd,FrustrationGated,,RewardedAd,RewardedAd,yok
+q0,D7,Adaptive,None,,Adaptive,Adaptive,yok
+q0,ARPDAU proxy,Adaptive,None,,Adaptive,Adaptive,yok
+q0,D7,Adaptive,FrustrationGated,,Adaptive,Adaptive,[0.1267  0.15]
+q0,ARPDAU proxy,Adaptive,FrustrationGated,,Adaptive,Adaptive,yok
+q0,D7,Adaptive,RewardedAd,,Adaptive,Adaptive,[0.08  0.15]
+q0,ARPDAU proxy,Adaptive,RewardedAd,,RewardedAd,RewardedAd,[0.08  0.1033]
+q0,D7,FixedExtraMoves,None,,FixedExtraMoves,FixedExtraMoves,yok
+q0,ARPDAU proxy,FixedExtraMoves,None,,None,None,yok
+q0,D7,FixedExtraMoves,FrustrationGated,,FixedExtraMoves,FixedExtraMoves,yok
+q0,ARPDAU proxy,FixedExtraMoves,FrustrationGated,,FrustrationGated,FrustrationGated,yok
+q0,D7,FixedExtraMoves,RewardedAd,,FixedExtraMoves,FixedExtraMoves,yok
+q0,ARPDAU proxy,FixedExtraMoves,RewardedAd,,RewardedAd,RewardedAd,yok
+q0,D7,FixedExtraMoves,Adaptive,,FixedExtraMoves,FixedExtraMoves,yok
+q0,ARPDAU proxy,FixedExtraMoves,Adaptive,,Adaptive,Adaptive,yok

@@ -1,0 +1,18 @@
+id: 10
+tier: hard   # tasarım niyeti; ölçülmüş zorluk DEĞİL (bot henüz koşmadı)
+moves: 19
+continue: 5
+colors: 5
+preview: 2
+goal: clear box 10
+goal: collect yellow 12
+grid:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+B . . . . . . . B
+B . B . . . B . B
+B B B . # . B B B

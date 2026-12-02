@@ -1,0 +1,27 @@
+Sweet Spot / Gorunum: sahne icin manuel kontrol listesi (tasarim belgesi §6, feel/references/verify.md uyarlamasi)
+Otomatik testlerin olcemedigi seyler: gercek klavye ve fare cihazi, gercek ekranda his. Her madde icin bir satir not dusun.
+
+Hazirlik: Assets/SweetSpot/Scenes/Main.unity'yi ac, Play. (Telafi akisini gormek icin GameBootstrap'ta "Starting Loss Streak" = 2.)
+
+1. Giris: sutunlar soldan saga sirayla dolar; baslik, ust cubuk, serit aciklamasi ve tahta sirayla belirir (oyun ekraninda ipucu plakasi ve anahtar yok; anahtarlar Ayarlar sayfasinda). Tahta hareketsiz "takoz" gibi durmaz.
+2. Yavas surukle: tas parmagi kisa mesafe izler (en cok ~0,4 kare), birakinca yayla yerine doner.
+3. Surukle ile takas: esigi (kare boyunun %35'i) gecince takas olur; esik altinda birakirsan tas yerine doner, hamle harcanmaz.
+4. Tikla-tikla: ilk tikla tas kalkar (hafif buyur, halka); komsusuna tikla takas eder; ayni tasa tekrar tikla secimi kaldirir.
+5. Gecersiz takas: iki tas birbirine dogru itilir, yay geri getirir; hamle sayaci degismez.
+6. Dusme: tas yigina gomulmez, inerken hafifce ezilir (agir ama cevik). Uzun dusus daha sert ezer ama sinirlidir.
+7. Dolum: yeni tas, sutunun ustundeki soluk onizleme tasidir (ayni tur, ayni konumdan buyuyerek iner); onizleme bir yuva kayar, yeni onizleme yukaridan solarak gelir.
+8. Eslesme: tas hafif sisip kuculerek kaybolur; engel (kasa) hasar alinca titrer, canı bitince kirilir.
+9. Booster: dort tasli duz eslesmede roket dogar (kucuk pop); roketi takasla: sisip etkinlesir, satir/sutun temizlenir.
+10. Zincir: derinlik 2 ve ustunde "Zincir xN" belirir; darbe derinlikle orantili, bos zincirde cikmaz.
+11. YARIDA TUTMA: bir hamle oynarken (taslar hareket halindeyken) baska bir yere dokun/tikla: kalan olaylar hizlanir, taslar zipalamaz, hizlarini koruyarak son yerlerine gider; hemen yeni hamle yapilabilir.
+12. Hareketi azalt (anahtar): acikken konum degisimleri anlik, yalniz saydamlik gecisi kalir; ezilme, itme, sicrama yok. Hamle ortasinda acinca da hemen etkili olur.
+13. Klavye: oklar odak halkasini gezdirir (halka yalniz klavye kullanilinca gorunur); Enter ya da Bosluk secer, komsuda tekrar basinca takas eder; Esc secimi iptal eder; Tab ile yalniz ondeki sayfanin dugmelerine ve anahtarlarina gecilir; Esc oyunda Ayarlar'i acar, Ayarlar'da kapatir, ogreticide Gec gibi calisir, odak halkasi gorunur; Enter/Bosluk anahtari cevirir.
+14. Telafi alt sayfasi: tahta yerlesince alttan yumusakca yukselir; gerekce satiri cekirdegin Reason metnidir; "+N ucretsiz hamle al" (adacayi), "+5 hamle ile devam et - fiyat" (cerceveli, fiyat acik), "Seviyeden cik" (notr, ayni boy ve yazi agirligi). Geri sayim, konfeti, utandirma, kirmizi YOK.
+15. Telafiyi kabul et: sayac yeni degere gelir, "+N" yumusakca belirip solar; baska kutlama yok. Devam ve Cik yollari da dene; Cik sonrasi "Yeniden dene" paneli notrdur.
+16. Koyu tema anahtari: renkler ve simgeler koyu degerlere gecer (glyph kontrasti okunur), tas sekilleri ayirt edilir.
+17. Turkce karakterler (ı, ş, ğ, ü, ö, ç, İ) kesilmeden gorunur.
+18. Pencereyi daralt/genislet (telefon 390x844, masaustu): tahta tasmaz, metin kesilmez, alt sayfa tum genislikte (en cok 520 px).
+19. Ana ekran: acilista logo, Oyna, Nasil oynanir, Ayarlar; Oyna seviyeyi baslatir. Ilk Oyna'da ogretici bir kez gelir (Ileri, her zaman gorunur Gec); kapatip acinca bir daha kendiliginden gelmez, Nasil oynanir ile yeniden acilir.
+20. Ayarlar: oyundaki sag ust yuvarlak dugmeyle ve ana ekrandan acilir; Hareketi azalt ve Koyu tema oyunu kapatip acinca korunur; Geri acildigi sayfaya doner, Ana ekran (yalniz oyundan acilinca) ana ekrana doner.
+
+DOGRULANAMADI (bu pakette): gercek klavye/fare cihaziyla etkilesim (olay yonlendirmesi yalniz mantik duzeyinde test edildi); isletim sistemi "hareketi azalt" tercihi (Unity'den okuma yolu dogrulanamadi, ayar oyun icindedir); gercek mobil cihazda dokunma hissi.

@@ -1,0 +1,19 @@
+{
+    "name": "SweetSpot.Sim.Editor",
+    "rootNamespace": "SweetSpot.SimEditor",
+    "references": [
+        "SweetSpot.Core",
+        "SweetSpot.Sim"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

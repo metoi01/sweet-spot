@@ -1,0 +1,878 @@
+/*
+ * Sweet Spot: arayüz teması (tatlı, parlak, çizgi film şekerci). Renkler ve boşluklar özel özellikler (token); açık tema varsayılan,
+ * koyu tema ".theme-dark" (ek tema: yalnız zemin ve plakaların dışındaki yazılar değişir; plakalar iki temada da krem).
+ * Kural (feel skill): bu dosyada transition, animation, duration, ease YOK. Her hareket C# tarafında yaydan gelir.
+ *
+ * Yazı tipi: oyunun kendi yazı tipi Fredoka (SIL OFL 1.1; View/Fonts). Bütün katmanlar ".screen"in içindedir ve yazı tipi kalıtılır;
+ * başka hiçbir kural yazı tipini değiştirmez (FontTests sınar). Gövde Medium, "-unity-font-style: bold" gerçek SemiBold'u seçer
+ * (Medium varlığının ağırlık tablosu; sentetik kalınlaştırma yok).
+ *
+ * Plakalar (HUD çipi, düğmeler, alt sayfa) görsel olarak 9-dilimlidir: dilim kenarları (-unity-slice-*) görüntü pikselidir ve
+ * kesicinin ölçtüğü değerlerdir (Resources/Art/Ui/ui-metrics.json); testler eşleşmeyi sınar. Dilim ölçeği ve düğme/çip iç boşluğu öğe
+ * boyundan C# tarafında (UiPlates.FitContent) hesaplanır: yazı plakanın düz iç alanının ortasına oturur, bu yüzden .btn ve .chip
+ * iç boşluğu burada yazılmaz. Plaka üstündeki yazı iki temada da koyu erik (--plate-ink): plaka rengi temaya bağlı değildir.
+ * Yazı rengi kuralı: oyun ekranındaki her yazı tam mürekkeptir (plakada --plate-ink, zeminde --color-ink); soluk ("-soft") ton ve yarı
+ * saydamlık yalnız ikincil açıklamada (alt sayfa gerekçe satırı) kalır. ScreenTextTests bunu sınar.
+ *
+ * Yerleşim: dikey ekranda (telefon) logo üstte, [çipler, şerit, tahta] grubu kalan alanın ortasında. Yatay ekranda (".screen--wide",
+ * GameController.ApplyOrientation) çipler tahtanın solunda dikey bir sütunda durur ve tahta yüksekliği doldurur. HUD ölçeği tahtanın
+ * kare boyuyla birlikte iki basamakta büyür (".hud-l", ".hud-xl").
+ */
+
+.screen {
+    --color-bg: #F8C9DE;
+    --color-surface: #FFE6D2;
+    --color-tray: #E9D3F2;
+    --color-slot: #D9C3EE;
+    --color-ink: #5A1038;
+    --color-ink-soft: #7C2D57;
+    --color-line: #8A3F78;
+    --color-accent: #BFEBCF;
+    --color-on-accent: #5A1038;
+    --color-focus: #5A1038;
+    --color-scrim: rgba(90, 16, 56, 0.38);
+    --color-veil: rgba(255, 241, 247, 0.58);
+    --plate-ink: #5A1038;
+    --plate-ink-soft: #7C2D57;
+    --board-well: #7A3E1F;
+    --board-slot: #92502A;
+    --board-slot-line: #6A3318;
+
+    --tile-0: #E0243C;
+    --tile-1: #5BC236;
+    --tile-2: #2E8FE0;
+    --tile-3: #F2C21B;
+    --tile-4: #8E3FD0;
+    --tile-glyph-0: #FFF8EE;
+    --tile-glyph-1: #1F2328;
+    --tile-glyph-2: #FFF8EE;
+    --tile-glyph-3: #1F2328;
+    --tile-glyph-4: #FFF8EE;
+    --crate: #E8C58C;
+    --crate-line: #8A5A2B;
+    --rocket-face: #FFF3F3;
+    --rocket-ink: #C8102E;
+    --rocket-accent: #E0243C;
+
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --radius-card: 22px;
+    --radius-pill: 24px;
+
+    -unity-font-definition: url("../Fonts/Fredoka-Medium.asset");
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-bg);
+    background-image: resource("Art/Background/candy-sky");
+    background-size: cover;
+    /* Dikey arka plan: telefonda (aynı oran) tamamı görünür; yatay masaüstünde üst kenara yaslanır (bulutlar görünür, ortadaki düz pembe değil). */
+    background-position-x: center;
+    background-position-y: top;
+    background-repeat: no-repeat;
+    color: var(--color-ink);
+    padding: 10px 6px 14px 6px;
+}
+
+.screen.theme-dark {
+    --color-bg: #2A1631;
+    --color-surface: #FFE6D2;
+    --color-tray: #3A2142;
+    --color-slot: #4A2F58;
+    --color-ink: #FFE8F2;
+    --color-ink-soft: #E8C9DC;
+    --color-line: #D9A8CC;
+    --color-accent: #BFEBCF;
+    --color-on-accent: #5A1038;
+    --color-focus: #FFE8F2;
+    --color-scrim: rgba(20, 8, 28, 0.62);
+    --color-veil: rgba(16, 6, 22, 0.42);
+    --board-well: #3A2014;
+    --board-slot: #4C2C1B;
+    --board-slot-line: #2A160D;
+
+    background-image: none;
+}
+
+Label {
+    white-space: normal;
+    color: var(--color-ink);
+}
+
+/*
+ * Oyun perdesi: oynanırken arka plan görselinin üstüne düz, yumuşak bir süt rengi (koyu temada gece moru) örtü gelir; arka plan geri
+ * çekilir, tahta öne çıkar. Süs değil, tek renk. Saydamlığı GameController yayla sürer (Oyna'da gelir; ana ekran ve ayarlarda gider).
+ */
+.veil {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: var(--color-veil);
+    opacity: 0;
+}
+
+/*
+ * Sütun telefonda ekran genişliğidir. Yatay ekranda (".screen--wide") yan yana iki parça: solda HUD sütunu (logo, çipler), sağda tahta;
+ * grup ortalanır (sahnenin en çok genişliği tahtanın yükseklikten çıkan genişliğidir, GameController.FitBoard).
+ */
+.column {
+    width: 100%;
+    max-width: 760px;
+    flex-grow: 1;
+    flex-direction: column;
+}
+
+.screen--wide .column {
+    max-width: none;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.side {
+    width: 100%;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+.screen--wide .side {
+    width: 248px;
+    margin-right: 28px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.screen--wide.hud-l .side {
+    width: 300px;
+    margin-right: 36px;
+}
+
+.screen--wide.hud-xl .side {
+    width: 380px;
+    margin-right: 48px;
+}
+
+/* Başlık alanı: sabit yükseklik (ekranın ~%8'i); logo oranı korunarak sığar (background-size: contain, germe yok). Logo yoksa düz metin yedeği.
+   Menü düğmesi bu satırın sağ ucunda durur (üst çubuktaki çiplerin yerini almaz). Oyun sırasında logo tahtadan sakin, küçük. */
+.title {
+    width: 100%;
+    align-self: center;
+    height: 8%;
+    min-height: 48px;
+    max-height: 72px;
+    flex-shrink: 0;
+    margin-bottom: 0;
+    align-items: center;
+    justify-content: center;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/*
+ * Yatay ekranda logo HUD sütununun üstünde, sola yaslı ve sütun genişliğine ölçekli (menü düğmesi sağında, sütunun içinde): başlığın
+ * genişliği = sütun − (menü + 14 px); yükseklik = genişlik / logo oranı (1158/388 ≈ 2,98), böylece logo başlığı tam doldurur, taşmaz.
+ */
+.screen--wide .title {
+    width: auto;
+    align-self: stretch;
+    height: 65px;
+    min-height: 65px;
+    max-height: 65px;
+    margin-right: 54px;
+    margin-bottom: 20px;
+    background-position-x: left;
+}
+
+.screen--wide .menu-button {
+    right: -54px;
+}
+
+.screen--wide.hud-l .title {
+    height: 79px;
+    min-height: 79px;
+    max-height: 79px;
+    margin-right: 62px;
+    margin-bottom: 24px;
+}
+
+.screen--wide.hud-l .menu-button {
+    right: -62px;
+}
+
+.screen--wide.hud-xl .title {
+    height: 104px;
+    min-height: 104px;
+    max-height: 104px;
+    margin-right: 70px;
+    margin-bottom: 28px;
+}
+
+.screen--wide.hud-xl .menu-button {
+    right: -70px;
+}
+
+.title__text {
+    font-size: 34px;
+    -unity-font-style: bold;
+    color: #5A1038;
+    -unity-text-align: middle-center;
+}
+
+/* Menü düğmesi: krem daire, erik kenar ve üç erik çizgi (iki temada aynı; kenar zemine karşı >= 3:1, ScreenTextTests). */
+.menu-button {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    margin-top: -20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    border-width: 2px;
+    border-color: #8A3F78;
+    background-color: #FFF4EA;
+    align-items: center;
+    justify-content: center;
+}
+
+.hud-l .menu-button {
+    margin-top: -24px;
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+}
+
+.hud-xl .menu-button {
+    margin-top: -28px;
+    width: 56px;
+    height: 56px;
+    border-radius: 28px;
+}
+
+.menu-button__bar {
+    width: 16px;
+    height: 3px;
+    border-radius: 2px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    background-color: #5A1038;
+}
+
+.hud-xl .menu-button__bar {
+    width: 22px;
+}
+
+.menu-button__ring {
+    left: -6px;
+    right: -6px;
+    top: -6px;
+    bottom: -6px;
+    border-width: 3px;
+    border-color: var(--color-focus);
+    border-radius: 28px;
+}
+
+/* Üst çubuk: telefonda tahtanın hemen üstünde (sahne grubunun ilk satırı), yatay ekranda HUD sütununda alt alta. */
+.topbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    align-self: center;
+    width: 100%;
+    flex-shrink: 0;
+    min-height: 40px;
+    margin-bottom: 4px;
+}
+
+/* Yatay ekranda çipler içerik genişliğinde, sola yaslı, alt alta (düğme gibi tam genişlikte plaka değil). */
+.screen--wide .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 0;
+}
+
+/*
+ * Çipler sıkışmaz (flex-shrink: 0): sıkışan çipte yazı plakanın halkasına taşar. İçerik ortalanır; iç boşluğu UiPlates.FitContent
+ * plakanın düz iç alanından yazar. PlateTextFitTests yazının iç alana sığdığını ve ortada durduğunu sınar.
+ */
+.chip {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    height: 40px;
+    background-image: resource("Art/Ui/hud-chip");
+    -unity-slice-left: 153;
+    -unity-slice-top: 80;
+    -unity-slice-right: 153;
+    -unity-slice-bottom: 80;
+}
+
+.hud-l .chip {
+    height: 56px;
+}
+
+.hud-xl .chip {
+    height: 72px;
+}
+
+.screen--wide .chip {
+    margin-bottom: 10px;
+}
+
+.chip__label {
+    font-size: 14px;
+    -unity-font-style: bold;
+    color: var(--plate-ink);
+    margin: 0 6px 0 0;
+    padding: 0;
+}
+
+.chip__value {
+    font-size: 18px;
+    -unity-font-style: bold;
+    color: var(--plate-ink);
+    margin: 0;
+    padding: 0;
+}
+
+.hud-l .chip__label {
+    font-size: 19px;
+}
+
+.hud-l .chip__value {
+    font-size: 24px;
+}
+
+.hud-xl .chip__label {
+    font-size: 24px;
+}
+
+.hud-xl .chip__value {
+    font-size: 31px;
+}
+
+.chip__bonus {
+    position: absolute;
+    right: 14px;
+    top: -10px;
+    font-size: 15px;
+    -unity-font-style: bold;
+    color: var(--plate-ink);
+    background-color: var(--color-accent);
+    border-radius: 10px;
+    padding: 1px 7px;
+}
+
+.goals {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    flex-shrink: 1;
+}
+
+.screen--wide .goals {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.chip--goal {
+    margin-left: 8px;
+}
+
+.screen--wide .chip--goal {
+    margin-left: 0;
+}
+
+.chip__icon {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    margin-right: 6px;
+}
+
+.hud-l .chip__icon {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+}
+
+.hud-xl .chip__icon {
+    width: 42px;
+    height: 42px;
+    margin-right: 10px;
+}
+
+/*
+ * Sahne: [üst çubuk (telefonda)] ve [şerit açıklaması, tahta, zincir satırı] iki blok; kalan yükseklik logo-çipler, çipler-tahta ve
+ * tahtanın altı arasında TEK boşluk birimiyle eşit dağılır (space-evenly; telefonda yerin üçte biri tek yerde boş kalmaz). Tahta boyunu GameController sahne yüksekliğinden, sabit yükseklikli satırları düşerek hesaplar; bu yüzden bu satırların
+ * yüksekliği metne göre değişmez.
+ */
+.stage {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 120px;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/*
+ * Şerit açıklaması + tahta bir blok; zincir satırı bloğun hemen altında YÜZER (position: absolute), yerleşimde yer tutmaz. Böylece
+ * [çipler + şerit + tahta] grubunun üstündeki ve altındaki boşluk birebir eşittir (tek boşluk birimi): telefonda tahta genişliğe göre
+ * sınırlı olduğundan kalan yükseklik iki yana eşit dağılır, grup görsel merkezde durur.
+ */
+.playfield {
+    flex-shrink: 0;
+}
+
+/* Yatay ekranda tek blok (oyun alanı) dikeyde ortada, üstte ve altta eşit pay. */
+.screen--wide .stage {
+    justify-content: center;
+    padding-top: 36px;
+    padding-bottom: 36px;
+}
+
+/* Dikey ekranda öğretici açıkken grup üste toplanır: kart tahtanın altına, çerçevenin dışına sığar (GameController.UpdateCompact). */
+.tutorial-compact .stage {
+    justify-content: flex-start;
+    padding-top: 14px;
+}
+
+/* Şerit açıklaması: sakin (Medium, küçük), tam mürekkep. */
+.caption {
+    height: 20px;
+    font-size: 14px;
+    color: var(--color-ink);
+    margin-top: 4px;
+    margin-bottom: 8px;
+    -unity-text-align: middle-center;
+    align-self: center;
+}
+
+.hud-l .caption {
+    height: 24px;
+    font-size: 17px;
+}
+
+.hud-xl .caption {
+    height: 28px;
+    font-size: 20px;
+}
+
+.board-host {
+    flex-grow: 0;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Tahta kartı saydamdır: arkada şerit, çikolata zemin ve çerçeve sanatı (BoardPresenter yerleştirir). */
+.board {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.board__well {
+    background-color: var(--board-well);
+    border-radius: 12px;
+}
+
+.board__slot {
+    background-color: var(--board-slot);
+    border-radius: 24%;
+    border-width: 1px;
+    border-color: var(--board-slot-line);
+}
+
+.board__focus {
+    border-width: 3px;
+    border-color: var(--color-focus);
+    border-radius: 14px;
+}
+
+/* Seçim halkası: öğretici halkasıyla aynı dil, dışı erik içi krem (çikolata zeminde de krem taşın üstünde de okunur). */
+.board__select {
+    border-width: 3px;
+    border-color: #5A1038;
+    border-radius: 14px;
+}
+
+.board__select-inner {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    border-width: 3px;
+    border-color: #FFF3C4;
+    border-radius: 11px;
+}
+
+.toast {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: 26px;
+    font-size: 17px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-top: 6px;
+}
+
+.hud-l .toast {
+    height: 30px;
+    font-size: 20px;
+}
+
+.hud-xl .toast {
+    height: 34px;
+    font-size: 24px;
+}
+
+/* Ayarlar satırı (ayarlar sayfasında, krem panelin üstünde): yazı tam erik, anahtar panelin açık tonlarıyla iki temada aynı. */
+.setting {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 52px;
+    padding-left: 22px;
+    padding-right: 22px;
+}
+
+.setting__label {
+    font-size: 17px;
+    -unity-font-style: bold;
+    color: var(--plate-ink);
+}
+
+.switch {
+    width: 46px;
+    height: 26px;
+    border-radius: 13px;
+    background-color: var(--color-slot);
+    border-width: 1.5px;
+    border-color: var(--color-line);
+}
+
+.switch__on {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    border-radius: 12px;
+    background-color: var(--color-accent);
+}
+
+.switch__thumb {
+    position: absolute;
+    left: 2px;
+    top: 2px;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: #FFF8F2;
+    border-width: 1px;
+    border-color: var(--color-line);
+}
+
+.switch__ring {
+    left: -5px;
+    right: -5px;
+    top: -5px;
+    bottom: -5px;
+    border-width: 2px;
+    border-color: var(--color-focus);
+    border-radius: 18px;
+}
+
+/*
+ * Ana ekran: logo, büyük "Oyna" (tek nane dolgulu düğme) ve aynı plaka ailesinden "Nasıl oynanır", "Ayarlar". Zemin oyun ekranıyla aynı.
+ */
+.home {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px 24px 16px;
+    background-color: var(--color-bg);
+    background-image: resource("Art/Background/candy-sky");
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: top;
+    background-repeat: no-repeat;
+}
+
+.theme-dark .home {
+    background-image: none;
+}
+
+.home__column {
+    width: 100%;
+    max-width: 360px;
+    align-items: stretch;
+}
+
+.home__logo {
+    height: 170px;
+    margin-bottom: 40px;
+    align-items: center;
+    justify-content: center;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/*
+ * Öğretici: anlatılan öğenin çevresinde çift halka (dışı erik, içi krem: hem pembe zeminde hem çikolata tahtada görünür) ve hedefi
+ * örtmeyen sade bir kart. Kart düz krem yüzey, erik kenar; gölge ve degrade yok. Katman dokunuşu geçirir (tahta öğreticide oynanır);
+ * yalnız kart dokunuş alır. Kartın yeri koddan: yatay ekranda tahtanın yanında, dikeyde hedefin karşı yarısında (TutorialView.Place).
+ */
+.tutorial {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: none;
+}
+
+.tutorial__ring {
+    position: absolute;
+    border-width: 3px;
+    border-color: #5A1038;
+    border-radius: 16px;
+}
+
+.tutorial__ring-inner {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    border-width: 3px;
+    border-color: #FFF3C4;
+    border-radius: 13px;
+}
+
+.tutorial__dock {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 12px 12px 12px 12px;
+    align-items: center;
+}
+
+.tutorial__card {
+    width: 100%;
+    max-width: 420px;
+    padding: 16px 14px 6px 14px;
+    border-radius: 22px;
+    border-width: 2px;
+    border-color: #8A3F78;
+    background-color: #FFF4EA;
+}
+
+.tutorial__text {
+    font-size: 17px;
+    color: var(--plate-ink);
+    margin: 0 0 12px 0;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+.tutorial__buttons {
+    flex-direction: row;
+}
+
+.tutorial__button {
+    flex-grow: 1;
+    flex-basis: 0;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+/* Alt sayfa: dalgalı krema kenarlı krem panel (sheet-panel); genişliğe göre ölçeklenir, dalga bozulmaz. */
+.sheet-layer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: none;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.sheet-backdrop {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: var(--color-scrim);
+}
+
+.sheet {
+    width: 100%;
+    max-width: 440px;
+    margin-bottom: -14px;
+    padding: 64px 14px 40px 14px;
+    background-image: resource("Art/Ui/sheet-panel");
+    -unity-slice-left: 45;
+    -unity-slice-top: 108;
+    -unity-slice-right: 45;
+    -unity-slice-bottom: 62;
+}
+
+.sheet__grip {
+    display: none;
+}
+
+/* Krem panelin içindeki anahtarlar açık tonlarla çizilir (panel temaya bağlı değil): koyu temada da kenar ve odak koyu erik. */
+.sheet {
+    --color-slot: #D9C3EE;
+    --color-line: #8A3F78;
+    --color-focus: #5A1038;
+}
+
+.sheet__title {
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: var(--plate-ink);
+    -unity-text-align: middle-center;
+}
+
+.sheet__body {
+    font-size: 15px;
+    color: var(--plate-ink-soft);
+    -unity-text-align: upper-center;
+    margin-top: 8px;
+}
+
+.sheet__buttons {
+    margin-top: 20px;
+}
+
+/*
+ * Düğmeler (telafi sayfası; tasarım belgesi §8 "ret seçeneği eşit görünür", "EQUAL visual weight"): üçü de aynı yükseklik, aynı yazı boyu
+ * ve ağırlığı. Birincil (ücretsiz telafi) yalnız dolguyla ayrışır: nane yeşili plaka (btn-free); ücretli devam ve "Seviyeden çık" BİREBİR
+ * aynı plakadır (btn-plain: krem). Basılı durum plakayı değiştirir (görsel durum; hareket yaydan). Yazı koyu erik (plaka dolgusuna karşı
+ * >= 4,5:1), kenar plaka içindedir: dört kenarın her birinde halka bandının medyanı panel yüzeyine karşı >= 3:1 (kesici halkayı 3,2:1 tabanına
+ * koyulaştırır). Bu kurallar ButtonEqualityTests'te plaka PNG'lerinden piksel örneklenerek sınanır; yazının iç alana sığması ve ortası
+ * PlateTextFitTests'te. İç boşluk koddan (UiPlates.FitContent): yazı plakanın düz iç alanının ortasına oturur.
+ */
+.btn {
+    height: 54px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    background-image: resource("Art/Ui/btn-plain");
+    -unity-slice-left: 116;
+    -unity-slice-top: 80;
+    -unity-slice-right: 116;
+    -unity-slice-bottom: 80;
+}
+
+.btn__label {
+    font-size: 17px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--plate-ink);
+    margin: 0;
+    padding: 0;
+}
+
+/* Ana ekrandaki "Oyna": aynı plaka, daha yüksek ve daha büyük yazı (telafi sayfasında kullanılmaz). */
+.btn--large {
+    height: 66px;
+    margin-bottom: 14px;
+}
+
+.btn--large .btn__label {
+    font-size: 24px;
+}
+
+.btn__coin {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    margin-left: 6px;
+    margin-right: 4px;
+    background-image: resource("Art/Ui/coin");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.btn--primary {
+    background-image: resource("Art/Ui/btn-free");
+    -unity-slice-left: 162;
+    -unity-slice-top: 81;
+    -unity-slice-right: 162;
+    -unity-slice-bottom: 81;
+}
+
+.btn--primary.btn--pressed {
+    background-image: resource("Art/Ui/btn-free-pressed");
+    -unity-slice-left: 141;
+    -unity-slice-top: 72;
+    -unity-slice-right: 141;
+    -unity-slice-bottom: 72;
+}
+
+.btn--outlined {
+    background-image: resource("Art/Ui/btn-plain");
+    -unity-slice-left: 116;
+    -unity-slice-top: 80;
+    -unity-slice-right: 116;
+    -unity-slice-bottom: 80;
+}
+
+.btn--plain {
+    background-image: resource("Art/Ui/btn-plain");
+    -unity-slice-left: 116;
+    -unity-slice-top: 80;
+    -unity-slice-right: 116;
+    -unity-slice-bottom: 80;
+}
+
+.btn--outlined.btn--pressed {
+    background-image: resource("Art/Ui/btn-plain-pressed");
+    -unity-slice-left: 154;
+    -unity-slice-top: 74;
+    -unity-slice-right: 154;
+    -unity-slice-bottom: 74;
+}
+
+.btn--plain.btn--pressed {
+    background-image: resource("Art/Ui/btn-plain-pressed");
+    -unity-slice-left: 154;
+    -unity-slice-top: 74;
+    -unity-slice-right: 154;
+    -unity-slice-bottom: 74;
+}
+
+.btn__ring {
+    left: -5px;
+    right: -5px;
+    top: -5px;
+    bottom: -5px;
+    border-width: 3px;
+    border-color: #5A1038;
+    border-radius: 32px;
+}

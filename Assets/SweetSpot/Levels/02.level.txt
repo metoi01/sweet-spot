@@ -1,0 +1,17 @@
+id: 02
+tier: easy   # tasarım niyeti; ölçülmüş zorluk DEĞİL (bot henüz koşmadı)
+moves: 24
+continue: 5
+colors: 4
+preview: 2
+goal: clear box 4
+grid:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . B . . . .
+. . . . B . . . .
+. B . . B . . B .
