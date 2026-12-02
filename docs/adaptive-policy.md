@@ -41,7 +41,7 @@ Sınır: bu alan yalnız **bu seviyedeki** ödemeyi görür; oyuncunun genel öd
 
 Reklam teklifi en çok **bunalmış ama ücretsiz hakkını doldurmuş** oyuncuda ceza gibi hissettirebilir ("yine mi reklam?"). Bunu hafifletmek için reklam teklifi her zaman isteğe bağlıdır, ücretli devam yine sunulur ve teklif metni suçlayıcı değil, yalnız durumu söyler. Ödeme yapmış oyuncuya reklam sunmak da bir risk: "para verdim, şimdi reklam mı?" hissi. Bu risk simülasyonda modellenmiyor (reklam kabulü sabit `p_ad`); açık sorudur.
 
-### 2.3 Kıl payını oran mı, mutlak birim mi tanımlarsın? Neden?
+### 2.3 Kıl payı oranla mı, mutlak birimle mi tanımlanır? Neden?
 
 **Mutlak birim** (`RemainingGoalUnits <= 3`), artı bir güvenlik kuralı: hedefin yarısından fazlası kalmışsa kıl payı sayılmaz.
 
@@ -51,7 +51,7 @@ Reklam teklifi en çok **bunalmış ama ücretsiz hakkını doldurmuş** oyuncud
 
 Ek hamle de aynı mutlak ölçüyle seçilir (1-2 birim: +2, 3 birim: +3), en çok 3'tür (`MaxExtraMoves = 5` sınırının altında) ve deneme ya da kayıp sayısıyla **büyümez** (tuzak: "deneme sayısıyla sınırsız artan telafi ücretli devamı yer").
 
-### 2.4 Hayal kırıklığı eşiğini neye bağlarsın: üst üste kayıp mı, kıl payı birikimi mi?
+### 2.4 Hayal kırıklığı eşiği neye bağlanır: üst üste kayıp mı, kıl payı birikimi mi?
 
 İkisine birden, ama politika bunu kendisi hesaplamaz: `FrustrationScore` oyunun sinyal katmanından gelir (`LossStreakSignals`: `min(100, 25·üstÜsteKayıp + 10·penceredekiKılPayıKayıp)`). Eşik 50'dir (`RescueLimits.FrustrationThreshold`). Bu sayılar VARSAYIM'dır; örneğin 2 üst üste kayıp tek başına eşiğe ulaşır, 1 kayıp + 3 kıl payı da ulaşır. Politika eşiği kendi içinde değiştirmez; böylece sinyal katmanı gerçek analitikle değiştirildiğinde politika aynı kalır.
 
@@ -65,7 +65,7 @@ Hedeflenen "hak ettim / kural belli" hissidir. Metinler yalnız gerçek koşulla
 
 "Acındım" riski "3 kayıp üst üste" ifadesinde var. Bu bir tercih: kuralı görünür kılmak, gizli bir "acıma" ayarından daha dürüsttür. Gerçek oyuncu tepkisi ölçülmedi.
 
-### 2.6 Kohortta hangi sonucu görürsen politikayı başarısız sayarsın?
+### 2.6 Kohortta hangi sonuç politikayı başarısız sayar?
 
 Koşudan önce `docs/owner-failure-criterion.md` dosyasına yazıldı ve commit edildi (bu belgeden ve gövdeden önceki commit). Özeti:
 

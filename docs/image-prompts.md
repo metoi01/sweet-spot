@@ -3,7 +3,7 @@
 Bu dosya, görsellerin bir görsel üretim aracında üretilmesi için yazılan ilk (v1) prompt'ları içerir. Üretilen görsellere göre oyunun görünüm katmanı kodlanır.
 
 **Üretim sırası:** 3 (taş seti) → 1 (oyun ekranı referansı) → 2 (telafi teklifi ekranı).
-Yalnız 3 numaralı görsel oyunda doğrudan kullanılır; 1 ve 2 referanstır (arayüzün nasıl görüneceği). Hiçbiri gelmezse oyun düz renkli yer tutucularla çalışır ("görsel bekleniyor").
+Yalnız 3 numaralı görsel oyunda doğrudan kullanılır; 1 ve 2 referanstır (arayüzün nasıl görüneceği). Görsel yoksa oyun düz renkli yer tutucularla çalışır.
 
 **Ortak kurallar (üç prompt'ta da yazılı):**
 - Sade, mat, yüksek kontrast; süs yok, parlak mücevher, kıvılcım, gradient, kayan ışık yok.
@@ -55,7 +55,7 @@ Strict rules: no countdown timer, no pulsing glow, no confetti, no shaming copy,
 
 ## 3. Taş seti (oyunda doğrudan kullanılacak)
 
-Boyut: 2400×1600 (yatay, 3:2). Düz, nötr zemin; ben sonra tek tek keserim.
+Boyut: 2400×1600 (yatay, 3:2). Düz, nötr zemin; varlıklar sonra tek tek kesilir.
 
 ```
 A clean game asset sheet for a match-3 puzzle game, 2400x1600, flat neutral light-grey background (#E9E6DF), each asset centered in an equal-size cell with generous empty space between cells, front view, soft top-left light, matte finish, soft contact shadow, NO labels, NO text, NO borders between cells.
@@ -80,6 +80,6 @@ Style: calm, tactile, editorial, matte, consistent lighting and corner radius ac
 ---
 
 ## Notlar
-- Renk körlüğü için hem renk hem şekil kullandık. Tasarım belgesindeki "harf mi şekil mi" sorusunun (§9, soru 5) bu prompt'lardaki cevabı **şekil**; sen farklı seçersen prompt'taki glyph'leri değiştir.
-- Görselin kenarındaki yazıların bozuk çıkması olası; yalnız birkaç kısa yazı istedim. Bozuk çıkarsa görseli yine gönder, yazıyı kodla biz basacağız.
+- Renk körlüğü için hem renk hem şekil kullanılır. İlk tasarım notundaki "harf mi şekil mi" sorusunun (§9, soru 5) bu prompt'lardaki cevabı **şekil**; farklı bir seçim yapılırsa prompt'taki glyph'ler değiştirilmelidir.
+- Görseldeki yazıların bozuk çıkması olasıdır; bu yüzden yalnız birkaç kısa yazı istenir. Yazılar görselden değil, oyunda kodla basılır.
 - Üretim aracı gerçek şeffaf arka plan vermiyorsa sorun değil: taş setinde düz nötr zemin bu yüzden istendi.

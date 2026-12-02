@@ -124,9 +124,9 @@ A game title logo for "Sweet Spot", 1600x640, flat soft-lavender background (#E9
 ---
 
 ## Notlar
-- Taş setinde silüetler farklı olduğu için oyunda glyph çizmeyeceğiz; sprite'lar geldiğinde yer tutucu şekil çizimi kalkar.
-- Üretici şeffaf arka plan veremezse düz lavanta zemin yeterli; kesmesini ben yaparım.
-- Görsel üzerindeki yazılar bozuk çıkabilir; yazıyı oyunda kodla basarım.
+- Taş setinde silüetler farklı olduğu için oyunda glyph çizilmez; sprite'lar kullanıldığında yer tutucu şekil çizimi kalkar.
+- Üretici şeffaf arka plan veremezse düz lavanta zemin yeterlidir; kesim için `ArtSlicer` kullanılır.
+- Görsel üzerindeki yazılar bozuk çıkabilir; yazılar görselden değil, oyunda kodla basılır.
 
 ---
 

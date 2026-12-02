@@ -42,9 +42,5 @@ sysinfo.txt
 Thumbs.db
 desktop.ini
 
-# Yerel çalışma kopyaları
-/.worktrees/
-
-# Yerel araç ayarları ve Unity kullanıcı dosyası (commit edilmez)
-/.claude/
+# Unity kullanıcı dosyası (commit edilmez)
 ProjectSettings/PackageManagerSettings.asset

@@ -1,6 +1,6 @@
 # art-source
 
-Source images generated outside this repository by the project owner (image generator; prompts: docs/image-prompts-v2.md).
+Source images generated outside this repository by the repository author (image generator; prompts: docs/image-prompts-v2.md).
 They are inputs, not runtime assets, and are never edited: the Unity slicer reads them and writes the processed sprites the
 game loads under `Assets/SweetSpot/View/Resources/Art/` (Tiles, Frame, Background, Ui). This is the approved v2 art.
 
